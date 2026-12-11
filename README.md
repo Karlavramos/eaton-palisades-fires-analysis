@@ -20,7 +20,7 @@ When a wildfire burns, the first question is where. The harder question is who. 
 eaton-palisades-fires-analysis
 └───README.md
 └───fires_eji_analysis.ipynb   
-└───la_fires_false_color_analysis.ipynb 
+└───fire_scars_false_color_analysis.ipynb 
 └───.gitignore
 ```
 
