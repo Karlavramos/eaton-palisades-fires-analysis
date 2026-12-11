@@ -52,3 +52,5 @@ Landsat Collection 2 Level-2. Landsat 8[Dataset]. Microsoft Planetary Computer. 
 ## Acknowledgments
 
 This analysis was completed as part of [EDS 220: Working with Environmental Datasets]([https://eds-223-geospatial.github.io/](https://meds-eds-220.github.io/MEDS-eds-220-course/)), Master of Environmental Data Science, UC Santa Barbara.
+
+
